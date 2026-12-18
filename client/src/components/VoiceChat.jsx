@@ -1,6 +1,6 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import "D:/Desktop/tic-tac-toe/client/src/VoiceChat.css";
+import "../VoiceChat.css";
 
 const RTC_CONFIGURATION = {
   iceServers: [
